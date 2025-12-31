@@ -11,4 +11,12 @@ function hand.hasDuplicate(h)
 	return false
 end
 
+function hand.totalSum(h)
+	local sum = 0
+	for _, value in ipairs(h) do
+		sum = sum + value
+	end
+	return sum
+end
+
 return hand
